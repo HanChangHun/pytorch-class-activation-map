@@ -1,8 +1,8 @@
 # CAM
 
-CAM(Class Activation Map) implementation by pytorch.
+A PyTorch implementation of Class Activation Mapping (CAM).
 
-
+See the [original notebooks and results](jupyter%20notebook/) and the [2019 notebook and image snapshots](archive/README.md).
 
 Paper Author Implementation: https://github.com/metalbubble/CAM
 
