@@ -1,16 +1,9 @@
-# CAM
+# Class Activation Maps in PyTorch
 
-A PyTorch implementation of Class Activation Mapping (CAM).
+Visualize which regions influenced a ResNet-18 prediction. These 2019 notebooks adapt [the original CAM implementation](https://github.com/metalbubble/CAM).
 
-See the [original notebooks and results](jupyter%20notebook/) and the [2019 notebook and image snapshots](archive/README.md).
+Open [My_CAM.ipynb](jupyter%20notebook/My_CAM.ipynb) in Jupyter from the [notebook folder](jupyter%20notebook/). Run the cells with the included weights and sample images, then inspect `results/`.
 
-Paper Author Implementation: https://github.com/metalbubble/CAM
+The examples use older PyTorch APIs and OpenCV desktop windows. [Training](jupyter%20notebook/resnet_train%28transfer_learning%29.ipynb) requires separate data and edits to the dataset paths, split sizes and final save cell.
 
-# dataset
-I used Caltech 256 dataset.
-
-
-http://www.vision.caltech.edu/Image_Datasets/Caltech256/
-
-
-Griffin, G. Holub, AD. Perona, P. The Caltech 256. Caltech Technical Report.
+[2019 snapshots](archive/README.md) · Griffin, Holub and Perona, [The Caltech 256](http://www.vision.caltech.edu/Image_Datasets/Caltech256/), Caltech Technical Report.
